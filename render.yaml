@@ -1,0 +1,22 @@
+services:
+  - type: web
+    name: itassist-api
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn app.main:app --host 0.0.0.0 --port $PORT
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.12.10
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: DATABASE_URL
+        value: sqlite:///./data/itassist.db
+      - key: CHROMA_PERSIST_DIRECTORY
+        value: ./data/chroma
+      - key: APP_ENV
+        value: production
+      - key: JWT_SECRET
+        sync: false
+      - key: MAX_UPLOAD_MB
+        value: 10
