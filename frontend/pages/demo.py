@@ -1,10 +1,10 @@
+import os
+
 import httpx
 import streamlit as st
 
-from frontend.config import get_api_url
 
-
-API_URL = get_api_url()
+API_URL = os.getenv("ITASSIST_API_URL", "http://127.0.0.1:8000")
 
 st.set_page_config(page_title="ITAssist Demo", page_icon="IT", layout="wide")
 
