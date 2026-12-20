@@ -71,7 +71,7 @@ if create_account:
                 st.session_state.token = data["access_token"]
                 st.session_state.user = data["user"]
                 st.success("Account created successfully.")
-                st.switch_page("app.py")
+                st.switch_page("pages/dashboard.py")
             elif response.status_code == 409:
                 st.error("An account with this email already exists.")
             else:

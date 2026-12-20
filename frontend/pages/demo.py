@@ -18,7 +18,7 @@ try:
         data = response.json()
         st.session_state.token = data["access_token"]
         st.session_state.user = data["user"]
-        st.switch_page("app.py")
+        st.switch_page("pages/dashboard.py")
     else:
         st.error("The demo environment is unavailable.")
         st.markdown('[Back to landing page](/landing)')

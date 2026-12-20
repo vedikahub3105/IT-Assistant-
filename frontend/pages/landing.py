@@ -373,7 +373,7 @@ body, .stApp {
       <div class="nav-actions">
         <a class="btn btn-secondary" href="/login" target="_top">Sign In</a>
         <a class="btn btn-secondary" href="/demo" target="_top">Try Demo</a>
-        <a class="btn btn-primary" href="/" target="_top">Go to Dashboard <span aria-hidden="true">→</span></a>
+        <a class="btn btn-primary" href="/dashboard" target="_top">Go to Dashboard <span aria-hidden="true">→</span></a>
       </div>
     </div>
   </header>
@@ -606,7 +606,7 @@ body, .stApp {
             <h2>AI When You Need Speed. Humans When You Need Expertise.</h2>
             <p>Not every IT issue can be solved automatically. ITAssist ensures that unresolved problems have a clear path to human support, with relevant conversation context and structured ticket details.</p>
           </div>
-          <a class="btn btn-primary" href="/" target="_top">Explore ITAssist <span>→</span></a>
+          <a class="btn btn-primary" href="/dashboard" target="_top">Explore ITAssist <span>→</span></a>
         </div>
         <div class="compare-grid">
           <article class="compare-card">
@@ -665,7 +665,7 @@ body, .stApp {
         <h2>Make IT Support Smarter with ITAssist.</h2>
         <p>Get answers, resolve everyday technical issues, and connect with the right support – all through one intelligent platform.</p>
         <div style="display:flex;justify-content:center;gap:10px;flex-wrap:wrap">
-          <a class="btn btn-primary" href="/" target="_top">Go to ITAssist Dashboard <span>→</span></a>
+          <a class="btn btn-primary" href="/dashboard" target="_top">Go to ITAssist Dashboard <span>→</span></a>
           <a class="btn btn-secondary" href="/demo" target="_top">Try Demo</a>
           <a class="btn btn-outline" href="#features">Explore Features</a>
         </div>
@@ -681,7 +681,7 @@ body, .stApp {
           <p>Your Intelligent IT Support Assistant.</p>
         </div>
         <div class="footer-column"><h4>Quick Links</h4><a href="#home">Home</a><a href="#about">About</a><a href="#features">Features</a><a href="#how-it-works">How It Works</a><a href="#faq">FAQ</a></div>
-        <div class="footer-column"><h4>Platform</h4><a href="#features">AI Chatbot</a><a href="#conversation-memory">Conversation Context</a><a href="#escalation">Support Tickets</a><a href="/login" target="_top">Sign In</a><a href="/demo" target="_top">Try Demo</a><a href="/" target="_top">Dashboard</a></div>
+        <div class="footer-column"><h4>Platform</h4><a href="#features">AI Chatbot</a><a href="#conversation-memory">Conversation Context</a><a href="#escalation">Support Tickets</a><a href="/login" target="_top">Sign In</a><a href="/demo" target="_top">Try Demo</a><a href="/dashboard" target="_top">Dashboard</a></div>
         <div class="footer-column project"><h4>Project Information</h4><p>An AI-powered IT Helpdesk Agent developed as a final-year engineering project.</p></div>
       </div>
       <div class="copyright">© 2026 ITAssist. All rights reserved.</div>

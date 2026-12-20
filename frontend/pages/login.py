@@ -65,7 +65,7 @@ if try_demo:
             data = response.json()
             st.session_state.token = data["access_token"]
             st.session_state.user = data["user"]
-            st.switch_page("app.py")
+            st.switch_page("pages/dashboard.py")
         else:
             st.error("The demo account is unavailable. Please try again.")
     except httpx.RequestError:
@@ -85,7 +85,7 @@ if sign_in:
                 data = response.json()
                 st.session_state.token = data["access_token"]
                 st.session_state.user = data["user"]
-                st.switch_page("app.py")
+                st.switch_page("pages/dashboard.py")
             elif response.status_code in (401, 404):
                 st.error("Incorrect email or password.")
             else:
